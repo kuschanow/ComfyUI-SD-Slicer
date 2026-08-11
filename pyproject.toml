@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-sd-slicer"
+description = "A ComfyUI extension for slicing and combining AI models"
+version = "0.1.0"
+license = "LICENSE"
+
+[project.urls]
+Repository = "https://github.com/kuschanow/ComfyUI-SD-Slicer"
+
+[tool.comfy]
+PublisherId = "kuschanow"
+DisplayName = "ComfyUI-SD-Slicer"
+Icon = ""
