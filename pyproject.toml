@@ -1,21 +1,13 @@
 [project]
-name = "comfyui-sd-slicer"
+name = "sd-slicer"
 description = "Crossbreed models of the same architecture, block by block."
 version = "0.1.0"
-license = "LICENSE"
-keywords = [
-    "merge", "model merge", "checkpoint merge", "block merge", "merge block weighted",
-    "MBW", "supermerger", "weighted sum", "add difference", "interpolate", "blend",
-    "mix models", "crossbreed", "slice", "layer merge", "VAE merge", "LoRA merge",
-    "SD1.5", "SDXL", "SD3", "Flux", "UNet", "MMDiT", "diffusion", "stable diffusion",
-    "safetensors", "save checkpoint",
-]
+license = { text = "MIT License" }
 
 [project.urls]
 Repository = "https://github.com/kuschanow/ComfyUI-SD-Slicer"
-#  Used by Comfy Registry https://comfyregistry.org
 
 [tool.comfy]
 PublisherId = "kuschanow"
-DisplayName = "ComfyUI-SD-Slicer"
+DisplayName = "SD Slicer"
 Icon = ""
